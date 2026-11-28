@@ -1,7 +1,7 @@
 # 京都大学書道部 公式サイト
 
 京都大学書道部（kushodo.club）の公式サイトです。
-**この README はサイトの仕組みを変える人（開発担当）向け**です。お知らせや書展を更新するだけなら [docs/運用マニュアル.md](docs/運用マニュアル.md) を読んでください。
+**この README はサイトの仕組みを変える人向け**です。お知らせや書展を更新するだけなら [docs/運用マニュアル.md](docs/運用マニュアル.md) を読んでください。
 
 - サイトの本体: [Astro](https://astro.build/)（静的サイト）
 - 公開: [Cloudflare Workers](https://developers.cloudflare.com/workers/)（GitHub の `master` に push すると自動でビルドして公開）
@@ -26,7 +26,7 @@ GitHub に push ─────────────▶ Cloudflare がビル�
 
 | サービス | 何に使うか | 持ち主・入り方 | 備考 |
 | --- | --- | --- | --- |
-| GitHub `publickushodo-art/kushodopage` | コード | 京大書道部のアカウント（publickushodo-art）。開発担当を Collaborator に追加する | 旧リポジトリ `magarikado0/kushodopage` は使わない |
+| GitHub `publickushodo-art/kushodopage` | コード | 京大書道部のアカウント（publickushodo-art）。コードを触る人を Collaborator に追加する | 旧リポジトリ `magarikado0/kushodopage` は使わない |
 | microCMS（サービス `kushodo`） | 文章・画像 | 京大書道部の Google アカウントでも入れる | 無料プラン（API は5個まで。4個使用中） |
 | Cloudflare Workers（`kushodopage`） | 公開・DNS | 京大書道部のアカウント | `kushodo.club` と `www.kushodo.club` を Custom domain に設定。**無料プランのまま使う（有料プランにしない）** |
 | Google Drive | パンフレット PDF | 京都大学書道部広報係（public.kushodo@gmail.com） | 「パンフレット」フォルダ。「リンクを知っている全員」で共有 |
@@ -169,7 +169,7 @@ wrangler.jsonc         Cloudflare Workers の設定
 scripts/               旧サイトからの移行スクリプト
 public/                画像・_redirects など、そのまま公開するファイル
 public/archive/        以前のサイトの保存版（2026年11月にさくらサーバーから取り込み。検索結果には出さない。基本的に触らない）
-docs/                  運用マニュアル（編集担当向け）
+docs/                  運用マニュアル（お知らせ・書展などの更新手順）
 ```
 
 ### よくある変更
