@@ -26,8 +26,8 @@ pnpm-debug.log*
 # Cloudflare
 .wrangler/
 
-# 引き継ぎ書（Word）は GitHub に置かない
-docs/引き継ぎ書.docx
+# 引き継ぎ資料・運用マニュアルの Word 版は GitHub に置かない
+docs/2026Web引き継ぎ資料.docx
 docs/運用マニュアル.docx
 # Word などがファイルを開いている間にできる一時ファイル
 ~$*
