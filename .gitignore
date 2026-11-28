@@ -28,5 +28,6 @@ pnpm-debug.log*
 
 # 引き継ぎ書（Word）は GitHub に置かない
 docs/引き継ぎ書.docx
+docs/運用マニュアル.docx
 # Word などがファイルを開いている間にできる一時ファイル
 ~$*
